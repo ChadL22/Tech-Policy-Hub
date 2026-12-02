@@ -1,25 +1,39 @@
-- y: 2026
+- 'y': 2026
   m: APR
   cat: Annual Event
   title: A Record Turnout
-  summary: Our most recent event drew practitioners, scholars, and students for a full day of programming
-    -- summary and photos in the news archive.
+  summary: Our most recent event drew practitioners, scholars, and students for a full day of programming -- summary and photos in the news archive.
   link: annual-event.html
-- y: 2026
+- 'y': 2026
   m: FEB
   cat: Speaker Series
   title: DeepSeek and AI Governance
   summary: An academic and a practitioner unpack what DeepSeek means for global AI policy.
   link: speaker-series.html
-- y: 2025
+- 'y': 2025
   m: MAR
   cat: Speaker Series
   title: Privacy Research to Regulation
   summary: How academic privacy research can inform real-world privacy regulation.
   link: speaker-series.html
-- y: 2024
+- 'y': 2024
   m: NOV
   cat: Roundtable
   title: AI Policy Roundtable
   summary: A joint session with VCAI on the state of AI policy debates.
   link: speaker-series.html
+- 'y': 2026
+  m: NOV
+  cat: Speaker Series
+  title: Cybersecurity in the age of Agents
+  summary: |-
+    ​AI agents are changing the cybersecurity playbook. How might they shift the balance between attackers and defenders, and what will that mean for the institutions and communities they target?
+
+    ​Join the University of Maryland’s Tech Policy Hub for Cybersecurity in the Age of AI, a virtual conversation hosted by Sipho C. Langa, featuring:
+
+    ​Dr. Charlie Harry, a UMD cybersecurity researcher and director of the Center for Governance of Technology and Systems, whose experience includes a 14-year career at the National Security Agency.
+
+    ​Dr. Ido Sivan-Sevilla, a technology policy scholar, cybersecurity and privacy governance expert, and founder of the University of Maryland’s Tech Policy Hub, whose research bridges computer science and public policy to advance the governance of digital technologies.
+
+    ​This installment of the Tech Policy Hub Speaker Series will explore how AI agents are reshaping cyberattacks and defense, what these changes mean for organizations with limited resources, and how policy can help communities prepare. Bring your questions for a discussion connecting technical developments with the practical challenges of protecting people, systems, and public infrastructure.
+  link: https://youtu.be/8c_6g-Eq4pY
