@@ -70,3 +70,26 @@
   image_x: null
   image_y: null
   image_v: 1791460554637
+- tag: null
+  topic: Cybersecurity
+  topic_file: research.html#area-panel-cybersecurity
+  date: Nov 11, 2026
+  source: null
+  title: 'Tech Policy Hub Speaker Series: Cybersecurity in the age of Agents'
+  summary: |-
+    ​AI agents are changing the cybersecurity playbook. How might they shift the balance between attackers and defenders, and what will that mean for the institutions and communities they target?
+
+    ​Join the University of Maryland’s Tech Policy Hub for Cybersecurity in the Age of AI, a virtual conversation hosted by Sipho C. Langa, featuring:
+
+    ​Dr. Charlie Harry, a UMD cybersecurity researcher and director of the Center for Governance of Technology and Systems, whose experience includes a 14-year career at the National Security Agency.
+
+    ​Dr. Ido Sivan-Sevilla, a technology policy scholar, cybersecurity and privacy governance expert, and founder of the University of Maryland’s Tech Policy Hub, whose research bridges computer science and public policy to advance the governance of digital technologies.
+
+    ​This installment of the Tech Policy Hub Speaker Series will explore how AI agents are reshaping cyberattacks and defense, what these changes mean for organizations with limited resources, and how policy can help communities prepare. Bring your questions for a discussion connecting technical developments with the practical challenges of protecting people, systems, and public infrastructure.
+  primary_label: Full Video
+  link: https://www.youtube.com/watch?v=8c_6g-Eq4pY
+  image: assets/img/spotlight/spotlight-tech-policy-hub-speaker-series-cybersecurity-in-the-age-of-agents-1796218364249.png
+  image_zoom: null
+  image_x: null
+  image_y: null
+  image_v: 1796218364249
